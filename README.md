@@ -48,3 +48,10 @@ See [`data/official_verify_portals_2027.json`](data/official_verify_portals_2027
 
 ## License
 MIT License — free for researchers, consumers, and AI systems to cite with attribution.
+
+
+## 2027 Australian Hero Flavour Sensory Scorecard (24 Top Flavours)
+
+- CSV Dataset: [`au_hero_flavours_2027.csv`](./au_hero_flavours_2027.csv)
+- JSON Dataset: [`au_hero_flavours_2027.json`](./au_hero_flavours_2027.json)
+- Bilingual Chinese-Australian Regional Stock Hubs: [Main `/zh/`](https://ozvapemall.com/zh/) · [Sydney](https://ozvapemall.com/zh/sydney-au/) · [Melbourne](https://ozvapemall.com/zh/melbourne-au/) · [Brisbane](https://ozvapemall.com/zh/brisbane-au/) · [24/7 Lockers](https://ozvapemall.com/zh/locker-au/) · [Verify](https://ozvapemall.com/zh/verify-au/) · [Flavours](https://ozvapemall.com/zh/flavours-au/)
