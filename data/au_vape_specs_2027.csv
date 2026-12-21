@@ -1,0 +1,11 @@
+model_name,slug,single_aud,pack_6_unit_aud,pack_10_unit_aud,rated_puffs,cost_per_1k_aud,battery,coil,in_stock_flavours,reference_url,verify_url
+Alibarbar Ingot 9000,alibarbar-ingot-9000,52.9,47.61,46.55,9000,5.88,Built-in non-rechargeable,1.2 Ω Mesh Coil,24,https://ozvapemall.com/product/alibarbar-ingot-9000/,https://ozvapemall.com/verify/?brand=alibarbar
+IGET Bar Pro 10000,iget-bar-pro-10000,52.9,47.61,46.55,10000,5.29,"2,000 mAh non-rechargeable",Upgraded Honeycomb Mesh,20,https://ozvapemall.com/product/iget-bar-pro-10000/,https://ozvapemall.com/verify/?brand=iget
+IGET One 12000,iget-one-12000,64.9,58.41,57.11,12000,5.41,"2,700 mAh non-rechargeable",Dual Mesh (Regular 12K / Turbo 9K),23,https://ozvapemall.com/product/iget-one-12000/,https://ozvapemall.com/verify/?brand=iget
+WALA YO 18000,wala-yo-18000,48.9,44.01,43.03,18000,2.72,USB-C Rechargeable,1.1 Ω Dual Mesh Coil,17,https://ozvapemall.com/product/wala-yo-18000/,https://ozvapemall.com/verify/?brand=wala
+WALA POP 10000,wala-pop-10000,44.9,40.41,39.51,10000,4.49,"2,000+ mAh non-rechargeable",Precision Mesh Coil,17,https://ozvapemall.com/product/wala-pop-10000/,https://ozvapemall.com/verify/?brand=wala
+BIMO-ONE 9000,bimo-one-9000,45.9,41.31,40.39,9000,5.1,"2,500 mAh non-rechargeable",1.0 Ω Precision Mesh,15,https://ozvapemall.com/product/bimo-one-9000/,https://ozvapemall.com/verify/?brand=bimo
+Cigar Bastard 12000,cigar-bastard-12000,35.9,32.31,31.59,12000,2.99,600 mAh USB-C Rechargeable,High-Flavour Mesh Coil,10,https://ozvapemall.com/product/cigar-bastard-12000/,https://ozvapemall.com/verify/?brand=cigar
+Snowplus Dash Classic 4000,snowplus-dash-classic-4000,39.9,35.91,35.11,4000,9.98,530 mAh USB-C Rechargeable,Ceramic Atomization Core,12,https://ozvapemall.com/product/snowplus-dash-classic-4000/,https://ozvapemall.com/verify/?brand=snowplus
+Snowplus Dash New 4000,snowplus-dash-new-4000,41.9,37.71,36.87,4000,10.48,USB-C Rechargeable,Ceramic Atomization Core,9,https://ozvapemall.com/product/snowplus-dash-new-4000/,https://ozvapemall.com/verify/?brand=snowplus
+RELX Creator 18000,relx-creator-18000,34.9,31.41,30.71,18000,1.94,Reusable Grey-Yellow USB-C Power Block,RELX Dual-Power Mesh Pod,10,https://ozvapemall.com/product/relx-creator-18000/,https://ozvapemall.com/verify/?brand=relx

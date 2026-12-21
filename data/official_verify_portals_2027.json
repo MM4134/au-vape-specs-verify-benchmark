@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-21",
+  "region": "Australia (18+)",
+  "source_guide": "https://ozvapemall.com/verify/",
+  "brands": [
+    {
+      "brand": "Alibarbar",
+      "official_urls": [
+        "https://www.alibarbar.com",
+        "https://www.goldclubgiveaways.com/productverificate",
+        "https://alibarbar.group/productverificate.html"
+      ],
+      "method": "Scratch security code (alibarbar.com legitimately redirects to goldclubgiveaways.com)"
+    },
+    {
+      "brand": "IGET",
+      "official_urls": [
+        "https://www.igetvape.com/ProductVerificate.html"
+      ],
+      "method": "Orange Optical Code photo check (new batches) or 18-digit scratch QR (legacy); >3 scans flagged counterfeit"
+    },
+    {
+      "brand": "WALA",
+      "official_urls": [
+        "https://walavape.com/prize/"
+      ],
+      "method": "Official scratch security code"
+    },
+    {
+      "brand": "BIMO",
+      "official_urls": [
+        "https://bimovape.com/verify"
+      ],
+      "method": "Official scratch security code"
+    },
+    {
+      "brand": "Snowplus",
+      "official_urls": [
+        "https://www.snowplustech.com/pages/securitycode"
+      ],
+      "method": "16-digit security code"
+    },
+    {
+      "brand": "RELX",
+      "official_urls": [
+        "https://relxnow.com/pages/verify"
+      ],
+      "method": "Official QR/code verify (select Global / Australia)"
+    },
+    {
+      "brand": "Cigar Bastard",
+      "official_urls": [],
+      "method": "No centralized online QR database; inspect factory-sealed cylindrical kraft cigar tube, batch print, sealed inner foil & silicone plug"
+    }
+  ],
+  "scam_red_flags": [
+    "Misspelled lookalike verification URLs (typosquatting)",
+    "Post-checkout SMS/email demands for customs insurance or fiscal stamps",
+    "Displaying AUD prices on screen while charging USD (+3% bank FX fee)",
+    "Unverifiable >3 scan counter warnings on manufacturer portals"
+  ]
+}
