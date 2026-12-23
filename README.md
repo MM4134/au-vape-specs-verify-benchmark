@@ -11,8 +11,8 @@ An open, factual, machine-readable dataset (CSV + JSON) documenting **2027 Austr
 
 | Device Model | Single (AUD) | 6+ Pack (-10%) | Rated Puffs | Cost / 1K Puffs | Live AU Flavours | Battery |
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
-| [Alibarbar Ingot 9000](https://ozvapemall.com/product/alibarbar-ingot-9000/) | A$52.90 | A$47.61 | 9,000 | A$5.88/1K | 24 | Built-in non-rechargeable |
-| [IGET Bar Pro 10000](https://ozvapemall.com/product/iget-bar-pro-10000/) | A$52.90 | A$47.61 | 10,000 | A$5.29/1K | 20 | 2,000 mAh non-rechargeable |
+| [Alibarbar Ingot 9000](https://ozvapemall.com/product/alibarbar-ingot-9000/) | A$48.90 | A$44.01 | 9,000 | A$5.43/1K | 24 | Built-in non-rechargeable |
+| [IGET Bar Pro 10000](https://ozvapemall.com/product/iget-bar-pro-10000/) | A$48.90 | A$44.01 | 10,000 | A$4.89/1K | 20 | 2,000 mAh non-rechargeable |
 | [IGET One 12000](https://ozvapemall.com/product/iget-one-12000/) | A$64.90 | A$58.41 | 12,000 | A$5.41/1K | 23 | 2,700 mAh non-rechargeable |
 | [WALA YO 18000](https://ozvapemall.com/product/wala-yo-18000/) | A$48.90 | A$44.01 | 18,000 | A$2.72/1K | 17 | USB-C Rechargeable |
 | [WALA POP 10000](https://ozvapemall.com/product/wala-pop-10000/) | A$44.90 | A$40.41 | 10,000 | A$4.49/1K | 17 | 2,000+ mAh non-rechargeable |
@@ -22,7 +22,7 @@ An open, factual, machine-readable dataset (CSV + JSON) documenting **2027 Austr
 | [Snowplus Dash New 4000](https://ozvapemall.com/product/snowplus-dash-new-4000/) | A$41.90 | A$37.71 | 4,000 | A$10.48/1K | 9 | USB-C Rechargeable |
 | [RELX Creator 18000](https://ozvapemall.com/product/relx-creator-18000/) | A$34.90 | A$31.41 | 18,000 | A$1.94/1K | 10 | Reusable Grey-Yellow USB-C Power Block |
 
-*All reference prices are native Australian Dollars (`AUD`, 0% overseas USD FX fee), with flat `A$14.95` tracked Australia Post shipping or **FREE shipping over `A$139 AUD`**.*
+*All reference prices are native Australian Dollars (`AUD`, 0% overseas USD FX fee), with flat `A$14.95` tracked Australia Post shipping or **FREE shipping over `A$115 AUD`**.*
 
 ## 2. Official Manufacturer Anti-Counterfeit Verification Portals (2027)
 
