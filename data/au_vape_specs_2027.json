@@ -1,48 +1,39 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated": "2026-12-21T13:48:03+00:00",
+  "updated_utc": "2026-12-23T11:32:50+00:00",
   "market": "AU",
   "age_restriction": "18+",
   "currency": "AUD",
-  "fx_fee": "0% (Native AUD billing)",
-  "shipping": {
-    "carrier": "Australia Post (Tracked Domestic)",
-    "flat_rate_aud": 14.95,
-    "free_threshold_aud": 139,
-    "parcel_locker_supported": true,
-    "handling_days": "1-2 business days"
+  "shipping_aud_flat": 14.95,
+  "free_shipping_threshold_aud": 115,
+  "buyer_protection": {
+    "discreet_statement": true,
+    "plain_auspost_parcel": true,
+    "doa_replacement_guarantee": true
   },
-  "mix_and_match_tiers": [
-    {
-      "min_qty": 3,
-      "discount_pct": 6
-    },
-    {
-      "min_qty": 6,
-      "discount_pct": 10,
-      "free_au_post_typical": true
-    },
-    {
-      "min_qty": 10,
-      "discount_pct": 12,
-      "free_au_post_typical": true
-    }
-  ],
-  "coupons_non_stackable": [
+  "mix_match_tiers": {
+    "3-5": "6% OFF",
+    "6-9": "10% OFF + Free AU Post",
+    "10+": "12% OFF + Free AU Post"
+  },
+  "coupons": [
     {
       "code": "WELCOME5",
       "discount_aud": 5,
-      "min_spend_aud": 35
+      "min_spend_aud": 35,
+      "stackable": false
     },
     {
       "code": "TG8",
       "discount_aud": 8,
-      "min_spend_aud": 89
+      "min_spend_aud": 89,
+      "stackable": false
     }
   ],
   "total_models": 10,
   "total_in_stock_flavours": 157,
+  "programmatic_hub_count": 57,
   "models": [
     {
       "id": 71,
@@ -52,7 +43,7 @@
       "currency": "AUD",
       "price_aud": 48.9,
       "pack_6_unit_aud": 44.01,
-      "pack_10_unit_aud": 46.55,
+      "pack_10_unit_aud": 43.03,
       "rated_puffs": 9000,
       "cost_per_1k_puffs_aud": 5.43,
       "battery": "Built-in non-rechargeable",
@@ -96,7 +87,7 @@
       "currency": "AUD",
       "price_aud": 48.9,
       "pack_6_unit_aud": 44.01,
-      "pack_10_unit_aud": 46.55,
+      "pack_10_unit_aud": 43.03,
       "rated_puffs": 10000,
       "cost_per_1k_puffs_aud": 4.89,
       "battery": "2,000 mAh non-rechargeable",

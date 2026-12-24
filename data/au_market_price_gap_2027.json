@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-24",
+  "currency": "AUD",
+  "methodology": "Publicly listed Australian online stockist single-unit ranges vs OZ Vape Mall native AUD live catalog (zero 3% overseas FX surcharge).",
+  "benchmarks": [
+    {
+      "model": "Alibarbar Ingot 9000",
+      "au_market_typical_aud": "A$51.00 - A$78.00",
+      "ozvm_single_aud": 48.9,
+      "ozvm_6pack_unit_aud": 44.01,
+      "live_flavours": 24,
+      "url": "https://ozvapemall.com/product/alibarbar-ingot-9000/"
+    },
+    {
+      "model": "IGET Bar Pro 10000",
+      "au_market_typical_aud": "A$45.00 - A$55.00",
+      "ozvm_single_aud": 48.9,
+      "ozvm_6pack_unit_aud": 44.01,
+      "live_flavours": 20,
+      "url": "https://ozvapemall.com/product/iget-bar-pro-10000/"
+    },
+    {
+      "model": "Cigar Bastard 12000",
+      "au_market_typical_aud": "A$34.90 - A$42.00",
+      "ozvm_single_aud": 35.9,
+      "ozvm_6pack_unit_aud": 32.31,
+      "live_flavours": 10,
+      "url": "https://ozvapemall.com/product/cigar-bastard-12000/"
+    },
+    {
+      "model": "WALA YO 18000",
+      "au_market_typical_aud": "A$45.00 - A$52.00",
+      "ozvm_single_aud": 48.9,
+      "ozvm_6pack_unit_aud": 44.01,
+      "live_flavours": 17,
+      "url": "https://ozvapemall.com/product/wala-yo-18000/"
+    },
+    {
+      "model": "RELX Creator 18000",
+      "au_market_typical_aud": "A$34.90 - A$45.00",
+      "ozvm_single_aud": 34.9,
+      "ozvm_6pack_unit_aud": 31.41,
+      "live_flavours": 10,
+      "url": "https://ozvapemall.com/product/relx-creator-18000/"
+    }
+  ],
+  "shipping_and_guarantees": {
+    "free_auspost_threshold_aud": 115,
+    "flat_auspost_aud": 14.95,
+    "doa_lost_parcel_guarantee_days": 7,
+    "discreet_neutral_bank_statement": true
+  }
+}

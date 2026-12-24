@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-24",
   "region": "Australia (18+)",
   "source_guide": "https://ozvapemall.com/verify/",
+  "buyer_protection": {
+    "free_shipping_threshold_aud": 115,
+    "flat_auspost_aud": 14.95,
+    "doa_lost_parcel_guarantee_days": 7,
+    "discreet_neutral_bank_statement": true,
+    "native_aud_zero_fx_fee": true
+  },
   "brands": [
     {
       "brand": "Alibarbar",

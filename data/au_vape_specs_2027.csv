@@ -1,6 +1,6 @@
 model_name,slug,single_aud,pack_6_unit_aud,pack_10_unit_aud,rated_puffs,cost_per_1k_aud,battery,coil,in_stock_flavours,reference_url,verify_url
-Alibarbar Ingot 9000,alibarbar-ingot-9000,48.9,44.01,46.55,9000,5.43,Built-in non-rechargeable,1.2 Ω Mesh Coil,24,https://ozvapemall.com/product/alibarbar-ingot-9000/,https://ozvapemall.com/verify/?brand=alibarbar
-IGET Bar Pro 10000,iget-bar-pro-10000,48.9,44.01,46.55,10000,4.89,"2,000 mAh non-rechargeable",Upgraded Honeycomb Mesh,20,https://ozvapemall.com/product/iget-bar-pro-10000/,https://ozvapemall.com/verify/?brand=iget
+Alibarbar Ingot 9000,alibarbar-ingot-9000,48.9,44.01,43.03,9000,5.43,Built-in non-rechargeable,1.2 Ω Mesh Coil,24,https://ozvapemall.com/product/alibarbar-ingot-9000/,https://ozvapemall.com/verify/?brand=alibarbar
+IGET Bar Pro 10000,iget-bar-pro-10000,48.9,44.01,43.03,10000,4.89,"2,000 mAh non-rechargeable",Upgraded Honeycomb Mesh,20,https://ozvapemall.com/product/iget-bar-pro-10000/,https://ozvapemall.com/verify/?brand=iget
 IGET One 12000,iget-one-12000,64.9,58.41,57.11,12000,5.41,"2,700 mAh non-rechargeable",Dual Mesh (Regular 12K / Turbo 9K),23,https://ozvapemall.com/product/iget-one-12000/,https://ozvapemall.com/verify/?brand=iget
 WALA YO 18000,wala-yo-18000,48.9,44.01,43.03,18000,2.72,USB-C Rechargeable,1.1 Ω Dual Mesh Coil,17,https://ozvapemall.com/product/wala-yo-18000/,https://ozvapemall.com/verify/?brand=wala
 WALA POP 10000,wala-pop-10000,44.9,40.41,39.51,10000,4.49,"2,000+ mAh non-rechargeable",Precision Mesh Coil,17,https://ozvapemall.com/product/wala-pop-10000/,https://ozvapemall.com/verify/?brand=wala
