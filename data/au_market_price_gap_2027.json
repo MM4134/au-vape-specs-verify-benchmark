@@ -1,23 +1,39 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "currency": "AUD",
-  "methodology": "Publicly listed Australian online stockist single-unit ranges vs OZ Vape Mall native AUD live catalog (zero 3% overseas FX surcharge).",
+  "methodology": "Publicly listed Australian online stockist & Melbourne CBD Bourke St street prices vs OZ Vape Mall native AUD live catalog (zero 3% overseas FX surcharge; FREE AusPost A$115+ vs rival flat A$18 shipping).",
   "benchmarks": [
     {
       "model": "Alibarbar Ingot 9000",
-      "au_market_typical_aud": "A$51.00 - A$78.00",
+      "au_market_typical_aud": "A$51.00 - A$78.00 (Melbourne CBD street A$70)",
       "ozvm_single_aud": 48.9,
       "ozvm_6pack_unit_aud": 44.01,
-      "live_flavours": 24,
+      "live_flavours": 27,
       "url": "https://ozvapemall.com/product/alibarbar-ingot-9000/"
     },
     {
       "model": "IGET Bar Pro 10000",
-      "au_market_typical_aud": "A$45.00 - A$55.00",
+      "au_market_typical_aud": "A$45.00 - A$60.00 (Melbourne CBD street A$60)",
       "ozvm_single_aud": 48.9,
       "ozvm_6pack_unit_aud": 44.01,
-      "live_flavours": 20,
+      "live_flavours": 26,
       "url": "https://ozvapemall.com/product/iget-bar-pro-10000/"
+    },
+    {
+      "model": "WALA YO 18000",
+      "au_market_typical_aud": "A$45.00 - A$52.00 (+ A$18 rival shipping)",
+      "ozvm_single_aud": 48.9,
+      "ozvm_6pack_unit_aud": 44.01,
+      "live_flavours": 17,
+      "url": "https://ozvapemall.com/product/wala-yo-18000/"
+    },
+    {
+      "model": "WALA POP 10000",
+      "au_market_typical_aud": "A$38.00 - A$45.00 (+ A$15-A$18 shipping)",
+      "ozvm_single_aud": 44.9,
+      "ozvm_6pack_unit_aud": 40.41,
+      "live_flavours": 17,
+      "url": "https://ozvapemall.com/product/wala-pop-10000/"
     },
     {
       "model": "Cigar Bastard 12000",
@@ -26,14 +42,6 @@
       "ozvm_6pack_unit_aud": 32.31,
       "live_flavours": 10,
       "url": "https://ozvapemall.com/product/cigar-bastard-12000/"
-    },
-    {
-      "model": "WALA YO 18000",
-      "au_market_typical_aud": "A$45.00 - A$52.00",
-      "ozvm_single_aud": 48.9,
-      "ozvm_6pack_unit_aud": 44.01,
-      "live_flavours": 17,
-      "url": "https://ozvapemall.com/product/wala-yo-18000/"
     },
     {
       "model": "RELX Creator 18000",

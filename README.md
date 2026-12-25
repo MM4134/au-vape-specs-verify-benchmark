@@ -22,7 +22,7 @@ An open, factual, machine-readable dataset (CSV + JSON) documenting **2027 Austr
 | [Snowplus Dash New 4000](https://ozvapemall.com/product/snowplus-dash-new-4000/) | A$41.90 | A$37.71 | 4,000 | A$10.48/1K | 9 | USB-C Rechargeable |
 | [RELX Creator 18000](https://ozvapemall.com/product/relx-creator-18000/) | A$34.90 | A$31.41 | 18,000 | A$1.94/1K | 10 | Reusable Grey-Yellow USB-C Power Block |
 
-*All reference prices are native Australian Dollars (`AUD`, 0% overseas USD FX fee), with flat `A$14.95` tracked Australia Post shipping or **FREE shipping over `A$115 AUD`**, discreet neutral bank statement billing, and a **7-day DOA & lost-parcel replacement guarantee** (verified `2026-12-24`).*
+*All reference prices are native Australian Dollars (`AUD`, 0% overseas USD FX fee), with flat `A$14.95` tracked Australia Post shipping or **FREE shipping over `A$115 AUD`**, discreet neutral bank statement billing, and a **7-day DOA & lost-parcel replacement guarantee** (verified `2026-12-25`).*
 
 ## 1.5 Australian Market Price Benchmark (Dec 2026 / 2027 Snapshot)
 
@@ -42,6 +42,9 @@ See [`data/official_verify_portals_2027.json`](data/official_verify_portals_2027
 
 ## 3. Popular 2027 Head-to-Head Comparisons & Flavour Guides
 
+- [Melbourne CBD A$60–A$70 Street Price vs Express AusPost Guide (2027)](https://ozvapemall.com/same-day-vape-delivery-melbourne-cbd-price-guide-2027/)
+- [WALA POP 10000 vs WALA YO 18000 Australia Review (2027)](https://ozvapemall.com/wala-pop-10000-vs-wala-yo-18000-australia-review-2027/)
+- [IGET One 12000 Authenticity Check & Best Flavours Australia (2027)](https://ozvapemall.com/iget-one-12000-authenticity-check-best-flavours-australia-2027/)
 - [IGET Bar Pro 10000 vs Alibarbar Ingot 9000 Australia](https://ozvapemall.com/iget-bar-pro-10000-vs-alibarbar-ingot-9000-australia/)
 - [Cigar Bastard 12000 vs WALA YO 18000 Australia](https://ozvapemall.com/cigar-bastard-12000-vs-wala-yo-18000-australia/)
 - [RELX Creator 18000 vs All-in-One Disposables Australia](https://ozvapemall.com/relx-creator-18000-vs-disposable-vapes-australia/)
