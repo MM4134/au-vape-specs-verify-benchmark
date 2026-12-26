@@ -42,7 +42,7 @@ See [`data/official_verify_portals_2027.json`](data/official_verify_portals_2027
 
 ## 3. Popular 2027 Head-to-Head Comparisons & Flavour Guides
 
-- [Alibarbar Swirl 13000 (A$60–A$87) vs Ingot 9000 & WALA YO 18000 Australia (2027)](https://ozvapemall.com/alibarbar-swirl-13000-vs-ingot-9000-wala-yo-18000-australia-2027/)
+- [Boxing Day & New Year 2027 Australia Vape Price & Delivery Guide](https://ozvapemall.com/boxing-day-new-year-vape-delivery-price-guide-australia-2027/)
 - [Melbourne CBD A$60–A$70 Street Price vs Express AusPost Guide (2027)](https://ozvapemall.com/same-day-vape-delivery-melbourne-cbd-price-guide-2027/)
 - [WALA POP 10000 vs WALA YO 18000 Australia Review (2027)](https://ozvapemall.com/wala-pop-10000-vs-wala-yo-18000-australia-review-2027/)
 - [IGET One 12000 Authenticity Check & Best Flavours Australia (2027)](https://ozvapemall.com/iget-one-12000-authenticity-check-best-flavours-australia-2027/)
