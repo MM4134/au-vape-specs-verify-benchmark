@@ -42,6 +42,9 @@ See [`data/official_verify_portals_2027.json`](data/official_verify_portals_2027
 
 ## 3. Popular 2027 Head-to-Head Comparisons & Flavour Guides
 
+- [Cheap Disposable Vapes Australia Under A$40 & A$50 (2027 Native AUD Leaderboard)](https://ozvapemall.com/cheap-vapes-australia-under-40-50-native-aud-2027/)
+- [Paying A$88 for One IGET One 12000 in Australia? (2027) Label Check & Alternatives](https://ozvapemall.com/iget-one-12000-price-australia-88-vs-48-90-alternatives-2027/)
+- [2027 澳洲電子煙私密收貨全攻略：24/7 AusPost 自提櫃＋中性帳單](https://ozvapemall.com/australia-vape-parcel-locker-privacy-bank-statement-chinese-guide-2027/)
 - [Alibarbar Swirl 13000 (A$60–A$87) vs Ingot 9000 & WALA YO 18000 Australia (2027)](https://ozvapemall.com/alibarbar-swirl-13000-vs-ingot-9000-wala-yo-18000-australia-2027/)
 - [Boxing Day & New Year 2027 Australia Vape Price & Delivery Guide](https://ozvapemall.com/boxing-day-new-year-vape-delivery-price-guide-australia-2027/)
 - [Melbourne CBD A$60–A$70 Street Price vs Express AusPost Guide (2027)](https://ozvapemall.com/same-day-vape-delivery-melbourne-cbd-price-guide-2027/)
