@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "currency": "AUD",
   "methodology": "Publicly listed Australian online stockist & Melbourne CBD Bourke St street prices vs OZ Vape Mall native AUD live catalog (zero 3% overseas FX surcharge; FREE AusPost A$115+ vs rival flat A$18 shipping).",
   "benchmarks": [
     {
       "model": "Alibarbar Ingot 9000",
-      "au_market_typical_aud": "A$51.00 - A$78.00 (Melbourne CBD street A$70)",
+      "au_market_typical_aud": "A$51.00 - A$78.00 (Melbourne CBD street A$70; rival free shipping A$150-A$200)",
       "ozvm_single_aud": 48.9,
       "ozvm_6pack_unit_aud": 44.01,
-      "live_flavours": 27,
+      "live_flavours": 24,
       "url": "https://ozvapemall.com/product/alibarbar-ingot-9000/"
     },
     {
@@ -16,7 +16,7 @@
       "au_market_typical_aud": "A$45.00 - A$60.00 (Melbourne CBD street A$60)",
       "ozvm_single_aud": 48.9,
       "ozvm_6pack_unit_aud": 44.01,
-      "live_flavours": 26,
+      "live_flavours": 20,
       "url": "https://ozvapemall.com/product/iget-bar-pro-10000/"
     },
     {
