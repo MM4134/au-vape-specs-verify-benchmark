@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mm4134.github.io/au-vape-specs-verify-benchmark/sitemap.xml
