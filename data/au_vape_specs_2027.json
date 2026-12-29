@@ -1,7 +1,7 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated_utc": "2026-12-29T03:10:28+00:00",
+  "updated_utc": "2026-12-29T05:31:59+00:00",
   "market": "AU",
   "age_restriction": "18+",
   "currency": "AUD",
@@ -42,7 +42,7 @@
   },
   "total_models": 10,
   "total_in_stock_flavours": 157,
-  "total_buying_guides": 62,
+  "total_buying_guides": 63,
   "programmatic_hub_count": 57,
   "authority_profiles": [
     "https://mm4134.github.io/au-vape-specs-verify-benchmark/",
@@ -243,7 +243,7 @@
       "battery": "Built-in non-rechargeable",
       "coil": "Precision mesh",
       "verify_url": "https://walavape.com/prize/",
-      "au_market_benchmark": "A$45.00-A$50.00 + A$18 rival shipping",
+      "au_market_benchmark": "A$44.90 single (3-pack A$126.62 FREE AusPost saves A$23.03)",
       "in_stock_flavour_cnt": 17,
       "in_stock_flavour_count": 17,
       "in_stock_flavours": [
@@ -351,7 +351,7 @@
       "battery": "USB-C rechargeable",
       "coil": "Ceramic tea core",
       "verify_url": "https://www.snowplustech.com/pages/securitycode",
-      "au_market_benchmark": "A$42.00-A$48.00 AU shops (soft tea finish · Ceylon Lemon Tea)",
+      "au_market_benchmark": "A$42.00-A$48.00 AU shops (soft tea finish · Hibiscus Ice Tea)",
       "in_stock_flavour_cnt": 12,
       "in_stock_flavour_count": 12,
       "in_stock_flavours": [
@@ -385,7 +385,7 @@
       "battery": "USB-C rechargeable",
       "coil": "Ceramic tea core",
       "verify_url": "https://www.snowplustech.com/pages/securitycode",
-      "au_market_benchmark": "A$45.00-A$52.00 AU shops (soft tea finish · Hibiscus Ice Tea)",
+      "au_market_benchmark": "A$45.00-A$52.00 AU shops (soft tea finish · Ceramic Tea Core)",
       "in_stock_flavour_cnt": 9,
       "in_stock_flavour_count": 9,
       "in_stock_flavours": [
@@ -416,7 +416,7 @@
       "battery": "USB-C reusable magnetic battery",
       "coil": "Mesh pod system",
       "verify_url": "https://relxnow.com/pages/verify",
-      "au_market_benchmark": "A$40.00-A$49.00 AU pods/kits (A$1.94/1K lowest AU)",
+      "au_market_benchmark": "A$34.90 native AUD (A$1.94/1K lowest AU · Sea Salt Lemon & Mint live)",
       "in_stock_flavour_cnt": 10,
       "in_stock_flavour_count": 10,
       "in_stock_flavours": [
