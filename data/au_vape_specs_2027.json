@@ -1,7 +1,7 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated_utc": "2026-12-27T03:09:09+00:00",
+  "updated_utc": "2026-12-29T03:10:28+00:00",
   "market": "AU",
   "age_restriction": "18+",
   "currency": "AUD",
@@ -14,7 +14,7 @@
     "doa_replacement_guarantee": "7-day DOA & lost-parcel free replacement or full AUD refund"
   },
   "mix_match_tiers": {
-    "3-5": "6% OFF (most 3-packs cross A$115 for FREE AU Post)",
+    "3-5": "6% OFF (3x A$48.90 saves A$23.75 with FREE AusPost)",
     "6-9": "10% OFF + FREE AU Post",
     "10+": "12% OFF + FREE AU Post"
   },
@@ -33,19 +33,21 @@
     }
   ],
   "au_market_price_gap_2027": {
-    "observed_date": "2026-12-27",
+    "observed_date": "2026-12-29",
     "rival_free_shipping_threshold_aud": "A$150.00-A$200.00 (vs OZVM A$115.00 FREE AusPost)",
+    "rival_flat_sydney_shipping_aud": "A$18.00 flat rival delivery (vs OZVM A$14.95 flat / FREE A$115+)",
     "rival_iget_one_delivered_aud": "A$73.00-A$88.00 (A$59.90-A$70 + A$13-A$19.90 shipping)",
-    "rival_swirl_13000_aud": "A$60.00-A$87.40 + A$18.00 flat shipping",
     "melbourne_cbd_street_aud": "A$60.00 IGET Bar Pro / A$70.00 Alibarbar Ingot",
     "ozvm_flagship_native_aud": "A$48.90 single / A$44.01 on 6+ pack (FREE AusPost A$115+)"
   },
   "total_models": 10,
   "total_in_stock_flavours": 157,
-  "total_buying_guides": 57,
+  "total_buying_guides": 62,
   "programmatic_hub_count": 57,
   "authority_profiles": [
+    "https://mm4134.github.io/au-vape-specs-verify-benchmark/",
     "https://github.com/MM4134/au-vape-specs-verify-benchmark",
+    "https://ozvapemallau.substack.com/",
     "https://t.me/ozvapemall_au",
     "https://x.com/ozvapemall",
     "https://www.youtube.com/@ozvapemall_au",
@@ -69,7 +71,7 @@
       "battery": "2350mAh non-rechargeable",
       "coil": "1.2ohm mesh",
       "verify_url": "https://www.alibarbar.com",
-      "au_market_benchmark": "A$60.00-A$70.00 AU street / Melbourne CBD",
+      "au_market_benchmark": "A$59.00-A$70.00 AU street / beats Swirl 13K + A$18 shipping",
       "in_stock_flavour_cnt": 24,
       "in_stock_flavour_count": 24,
       "in_stock_flavours": [
@@ -115,7 +117,7 @@
       "battery": "2000mAh non-rechargeable",
       "coil": "Honeycomb mesh",
       "verify_url": "https://www.igetvape.com/ProductVerificate.html",
-      "au_market_benchmark": "A$55.00-A$60.00 AU retail / Melbourne CBD",
+      "au_market_benchmark": "A$55.00-A$60.00 AU retail / Dynamic Mint live",
       "in_stock_flavour_cnt": 20,
       "in_stock_flavour_count": 20,
       "in_stock_flavours": [
@@ -157,7 +159,7 @@
       "battery": "2700mAh non-rechargeable",
       "coil": "Dual mesh (Regular/Turbo)",
       "verify_url": "https://www.igetvape.com/ProductVerificate.html",
-      "au_market_benchmark": "A$59.90-A$70.00 + A$13-A$19.90 shipping (up to A$88 delivered)",
+      "au_market_benchmark": "Mountain Spring Mint Ice live A$64.90 vs A$78-A$88 rival delivered",
       "in_stock_flavour_cnt": 23,
       "in_stock_flavour_count": 23,
       "in_stock_flavours": [
@@ -202,7 +204,7 @@
       "battery": "USB-C rechargeable",
       "coil": "1.1ohm Dual Mesh",
       "verify_url": "https://walavape.com/prize/",
-      "au_market_benchmark": "Beats Alibarbar Swirl 13000 at A$60-A$87.40 + A$18 shipping",
+      "au_market_benchmark": "A$2.72/1K (Mentos Mint / Mint Cooler) — beats A$18-shipped rivals",
       "in_stock_flavour_cnt": 17,
       "in_stock_flavour_count": 17,
       "in_stock_flavours": [
@@ -317,7 +319,7 @@
       "battery": "600mAh USB-C rechargeable",
       "coil": "Mesh coil",
       "verify_url": "https://ozvapemall.com/verify/",
-      "au_market_benchmark": "A$38.00-A$45.00 AU shops (Sealed Kraft Tube Verify)",
+      "au_market_benchmark": "A$38.00-A$45.00 AU shops (Sealed Kraft Tube Verify · Jasmine Longjing Tea)",
       "in_stock_flavour_cnt": 10,
       "in_stock_flavour_count": 10,
       "in_stock_flavours": [
@@ -349,7 +351,7 @@
       "battery": "USB-C rechargeable",
       "coil": "Ceramic tea core",
       "verify_url": "https://www.snowplustech.com/pages/securitycode",
-      "au_market_benchmark": "A$42.00-A$48.00 AU shops",
+      "au_market_benchmark": "A$42.00-A$48.00 AU shops (soft tea finish · Ceylon Lemon Tea)",
       "in_stock_flavour_cnt": 12,
       "in_stock_flavour_count": 12,
       "in_stock_flavours": [
@@ -383,7 +385,7 @@
       "battery": "USB-C rechargeable",
       "coil": "Ceramic tea core",
       "verify_url": "https://www.snowplustech.com/pages/securitycode",
-      "au_market_benchmark": "A$45.00-A$52.00 AU shops",
+      "au_market_benchmark": "A$45.00-A$52.00 AU shops (soft tea finish · Hibiscus Ice Tea)",
       "in_stock_flavour_cnt": 9,
       "in_stock_flavour_count": 9,
       "in_stock_flavours": [
@@ -414,7 +416,7 @@
       "battery": "USB-C reusable magnetic battery",
       "coil": "Mesh pod system",
       "verify_url": "https://relxnow.com/pages/verify",
-      "au_market_benchmark": "A$40.00-A$49.00 AU pods/kits",
+      "au_market_benchmark": "A$40.00-A$49.00 AU pods/kits (A$1.94/1K lowest AU)",
       "in_stock_flavour_cnt": 10,
       "in_stock_flavour_count": 10,
       "in_stock_flavours": [
