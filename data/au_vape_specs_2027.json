@@ -1,21 +1,30 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated_utc": "2026-12-30T03:09:14+00:00",
+  "updated_utc": "2027-01-01T03:09:41Z",
+  "theme_version": "3.8.1",
   "market": "AU",
   "age_restriction": "18+",
   "currency": "AUD",
   "shipping_aud_flat": 14.95,
   "free_shipping_threshold_aud": 115,
   "buyer_protection": {
+    "visa_mastercard_buyer_protection": true,
+    "no_payid_only_risk": true,
     "discreet_statement": true,
     "plain_auspost_parcel": true,
     "auspost_parcel_locker_247": true,
     "real_auspost_scan_hours": "24-48 business hours",
-    "doa_replacement_guarantee": "7-day DOA & lost-parcel free replacement or full AUD refund"
+    "doa_replacement_guarantee": "7-day DOA & lost-parcel free replacement or full AUD refund",
+    "zero_fake_reviews_policy": true
+  },
+  "rewards_v381": {
+    "scale": "100 pts = A$1.00 AUD",
+    "first_order_unlock": "Up to 500 pts (-A$5.00) on A$45+ first order (smooth 2-unit cap >= A$5.00; non-stackable with manual coupons)",
+    "mix_match_stacking": "Up to 5% or A$10 max on A$89+ orders stacked with 6%-12% Mix & Match"
   },
   "mix_match_tiers": {
-    "3-5": "6% OFF (3x A$48.90 saves A$23.75 with FREE AusPost)",
+    "3-5": "6% OFF (3x A$48.90 = A$137.90 delivered FREE AusPost, saves A$23.75)",
     "6-9": "10% OFF + FREE AU Post",
     "10+": "12% OFF + FREE AU Post"
   },
@@ -33,18 +42,12 @@
       "stackable": false
     }
   ],
-  "au_market_price_gap_2027": {
-    "observed_date": "2026-12-30",
-    "rival_free_shipping_threshold_aud": "A$150.00-A$200.00 (vs OZVM A$115.00 FREE AusPost)",
-    "rival_flat_sydney_shipping_aud": "A$18.00 flat rival delivery (vs OZVM A$14.95 flat / FREE A$115+)",
-    "rival_iget_one_delivered_aud": "A$73.00-A$88.00 (A$59.90-A$70 + A$13-A$19.90 shipping)",
-    "melbourne_cbd_street_aud": "A$60.00 IGET Bar Pro / A$70.00 Alibarbar Ingot",
-    "ozvm_flagship_native_aud": "A$48.90 single / A$44.01 on 6+ pack (FREE AusPost A$115+)"
-  },
   "total_models": 10,
   "total_in_stock_flavours": 157,
-  "total_buying_guides": 65,
-  "programmatic_hub_count": 57,
+  "total_buying_guides": 68,
+  "programmatic_hub_count": 61,
+  "campus_parcel_locker_hubs": 12,
+  "podcast_rss_url": "https://ozvapemall.com/podcast.xml",
   "audio_briefing_ep1_mp3": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-2027-au-buyer-podcast-ep1.mp3",
   "audio_briefing_zh_ep1_mp3": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-2027-au-zh-buyer-podcast-ep1.mp3",
   "wholesale_partner_deck_pdf": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-vape-mall-au-wholesale-partner-deck-2027.pdf",
@@ -75,7 +78,7 @@
       "battery": "2350mAh non-rechargeable",
       "coil": "1.2ohm mesh",
       "verify_url": "https://www.alibarbar.com",
-      "au_market_benchmark": "A$59.00-A$70.00 AU street / beats Swirl 13K + A$18 shipping",
+      "au_market_benchmark": "A$59.00-A$70.00 AU street / weight+LED+scan=1 verified",
       "in_stock_flavour_cnt": 24,
       "in_stock_flavour_count": 24,
       "in_stock_flavours": [
@@ -436,5 +439,6 @@
         "Watermelon Pod"
       ]
     }
-  ]
+  ],
+  "audio_briefing_ep3_mp3": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-2027-q1-au-buyer-briefing-ep3.mp3"
 }

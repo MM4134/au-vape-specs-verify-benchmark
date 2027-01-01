@@ -1,11 +1,11 @@
-model_name,slug,single_aud,pack_6_unit_aud,pack_10_unit_aud,rated_puffs,cost_per_1k_aud,battery,coil,in_stock_flavours,reference_url,verify_url
-Alibarbar Ingot 9000,alibarbar-ingot-9000,48.9,44.01,43.03,9000,5.43,2350mAh non-rechargeable,1.2ohm mesh,24,https://ozvapemall.com/product/alibarbar-ingot-9000/,https://www.alibarbar.com
-IGET Bar Pro 10000,iget-bar-pro-10000,48.9,44.01,43.03,10000,4.89,2000mAh non-rechargeable,Honeycomb mesh,20,https://ozvapemall.com/product/iget-bar-pro-10000/,https://www.igetvape.com/ProductVerificate.html
-IGET One 12000,iget-one-12000,64.9,58.41,57.11,12000,5.41,2700mAh non-rechargeable,Dual mesh (Regular/Turbo),23,https://ozvapemall.com/product/iget-one-12000/,https://www.igetvape.com/ProductVerificate.html
-WALA YO 18000,wala-yo-18000,48.9,44.01,43.03,18000,2.72,USB-C rechargeable,1.1ohm Dual Mesh,17,https://ozvapemall.com/product/wala-yo-18000/,https://walavape.com/prize/
-WALA POP 10000,wala-pop-10000,44.9,40.41,39.51,10000,4.49,Built-in non-rechargeable,Precision mesh,17,https://ozvapemall.com/product/wala-pop-10000/,https://walavape.com/prize/
-BIMO-ONE 9000,bimo-one-9000,45.9,41.31,40.39,9000,5.1,2500mAh non-rechargeable,1.0ohm precision mesh,15,https://ozvapemall.com/product/bimo-one-9000/,https://bimovape.com/verify
-Cigar Bastard 12000,cigar-bastard-12000,35.9,32.31,31.59,12000,2.99,600mAh USB-C rechargeable,Mesh coil,10,https://ozvapemall.com/product/cigar-bastard-12000/,https://ozvapemall.com/verify/
-Snowplus Dash Classic 4000,snowplus-dash-classic-4000,39.9,35.91,35.11,4000,9.98,USB-C rechargeable,Ceramic tea core,12,https://ozvapemall.com/product/snowplus-dash-classic-4000/,https://www.snowplustech.com/pages/securitycode
-Snowplus Dash New 4000,snowplus-dash-new-4000,41.9,37.71,36.87,4000,10.48,USB-C rechargeable,Ceramic tea core,9,https://ozvapemall.com/product/snowplus-dash-new-4000/,https://www.snowplustech.com/pages/securitycode
-RELX Creator 18000,relx-creator-18000,34.9,31.41,30.71,18000,1.94,USB-C reusable magnetic battery,Mesh pod system,10,https://ozvapemall.com/product/relx-creator-18000/,https://relxnow.com/pages/verify
+slug,name,price_aud,pack_3_unit_aud,pack_6_unit_aud,rated_puffs,cost_per_1k_aud,in_stock_flavour_cnt,battery,url
+alibarbar-ingot-9000,Alibarbar Ingot 9000,48.90,45.97,44.01,9000,5.43,24,2350mAh non-rechargeable,https://ozvapemall.com/product/alibarbar-ingot-9000/
+iget-bar-pro-10000,IGET Bar Pro 10000,48.90,45.97,44.01,10000,4.89,20,2000mAh non-rechargeable,https://ozvapemall.com/product/iget-bar-pro-10000/
+iget-one-12000,IGET One 12000,64.90,61.01,58.41,12000,5.41,23,2700mAh non-rechargeable,https://ozvapemall.com/product/iget-one-12000/
+wala-yo-18000,WALA YO 18000,48.90,45.97,44.01,18000,2.72,17,USB-C rechargeable,https://ozvapemall.com/product/wala-yo-18000/
+wala-pop-10000,WALA POP 10000,44.90,42.21,40.41,10000,4.49,17,Built-in non-rechargeable,https://ozvapemall.com/product/wala-pop-10000/
+bimo-one-9000,BIMO-ONE 9000,45.90,43.15,41.31,9000,5.1,15,2500mAh non-rechargeable,https://ozvapemall.com/product/bimo-one-9000/
+cigar-bastard-12000,Cigar Bastard 12000,35.90,33.75,32.31,12000,2.99,10,600mAh USB-C rechargeable,https://ozvapemall.com/product/cigar-bastard-12000/
+snowplus-dash-classic-4000,Snowplus Dash Classic 4000,39.90,37.51,35.91,4000,9.98,12,USB-C rechargeable,https://ozvapemall.com/product/snowplus-dash-classic-4000/
+snowplus-dash-new-4000,Snowplus Dash New 4000,41.90,39.39,37.71,4000,10.48,9,USB-C rechargeable,https://ozvapemall.com/product/snowplus-dash-new-4000/
+relx-creator-18000,RELX Creator 18000,34.90,32.81,31.41,18000,1.94,10,USB-C reusable magnetic battery,https://ozvapemall.com/product/relx-creator-18000/
