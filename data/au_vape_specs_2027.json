@@ -1,7 +1,7 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated_utc": "2027-01-01T03:09:41Z",
+  "updated_utc": "2027-01-02T03:05:51Z",
   "theme_version": "3.8.1",
   "market": "AU",
   "age_restriction": "18+",
@@ -44,7 +44,7 @@
   ],
   "total_models": 10,
   "total_in_stock_flavours": 157,
-  "total_buying_guides": 68,
+  "total_buying_guides": 69,
   "programmatic_hub_count": 61,
   "campus_parcel_locker_hubs": 12,
   "podcast_rss_url": "https://ozvapemall.com/podcast.xml",
