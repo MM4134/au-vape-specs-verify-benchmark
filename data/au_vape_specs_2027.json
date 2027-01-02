@@ -1,8 +1,8 @@
 {
   "store": "OZ Vape Mall Australia",
   "url": "https://ozvapemall.com/",
-  "updated_utc": "2027-01-02T03:05:51Z",
-  "theme_version": "3.8.1",
+  "updated_utc": "2027-01-02T04:53:52Z",
+  "theme_version": "3.8.2",
   "market": "AU",
   "age_restriction": "18+",
   "currency": "AUD",
@@ -18,11 +18,6 @@
     "doa_replacement_guarantee": "7-day DOA & lost-parcel free replacement or full AUD refund",
     "zero_fake_reviews_policy": true
   },
-  "rewards_v381": {
-    "scale": "100 pts = A$1.00 AUD",
-    "first_order_unlock": "Up to 500 pts (-A$5.00) on A$45+ first order (smooth 2-unit cap >= A$5.00; non-stackable with manual coupons)",
-    "mix_match_stacking": "Up to 5% or A$10 max on A$89+ orders stacked with 6%-12% Mix & Match"
-  },
   "mix_match_tiers": {
     "3-5": "6% OFF (3x A$48.90 = A$137.90 delivered FREE AusPost, saves A$23.75)",
     "6-9": "10% OFF + FREE AU Post",
@@ -33,13 +28,15 @@
       "code": "WELCOME5",
       "discount_aud": 5,
       "min_spend_aud": 35,
-      "stackable": false
+      "stackable": false,
+      "scope": "public"
     },
     {
-      "code": "TG8",
+      "code": "Telegram Exclusive (@ozvapemall_au)",
       "discount_aud": 8,
       "min_spend_aud": 89,
-      "stackable": false
+      "stackable": false,
+      "scope": "telegram_channel_members"
     }
   ],
   "total_models": 10,
@@ -440,5 +437,10 @@
       ]
     }
   ],
-  "audio_briefing_ep3_mp3": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-2027-q1-au-buyer-briefing-ep3.mp3"
+  "audio_briefing_ep3_mp3": "https://ozvapemall.com/wp-content/uploads/2026/12/oz-2027-q1-au-buyer-briefing-ep3.mp3",
+  "rewards_v382": {
+    "scale": "100 pts = A$1.00 AUD",
+    "first_order_unlock": "Up to 500 pts (-A$5.00) on A$35+ first order (protects RELX A$34.90; smooth 2-unit cap >= A$5.00; non-stackable with manual coupons)",
+    "mix_match_stacking": "Up to 5% or A$10 max on A$89+ orders stacked with 6%-12% Mix & Match"
+  }
 }

@@ -51,7 +51,7 @@
 <body>
   <div class="wrap">
     <section class="hero">
-      <span class="badge">Open Dataset · Updated 2027-01-02 · Theme v3.8.1 · Adults 18+ Australia (AU)</span>
+      <span class="badge">Open Dataset · Updated 2027-01-02 · Theme v3.8.2 · Adults 18+ Australia (AU)</span>
       <h1>2027 Australian Native AUD Vape Benchmark, Visa/MC Safety &amp; Official Verify Directory</h1>
       <p class="lead">Machine-readable native Australian Dollar (AUD) hardware specs, real delivered-cost math (beating "A$42 + A$18 shipping" traps &amp; 3% offshore USD bank fees), Visa &amp; Mastercard buyer protection vs PayID-only risk, 12 O-Week 24/7 AusPost Parcel Locker hubs, and official 7-brand anti-counterfeit portals — synced live from <a href="https://ozvapemall.com/?utm_source=github_pages&utm_medium=benchmark_tool&utm_campaign=au_2027_jan02">OZ Vape Mall Australia</a>.</p>
       <div class="cta-row">
@@ -87,8 +87,8 @@
         <div><label for="mSel">Model (Live AU Warehouse)</label><select id="mSel"></select></div>
         <div><label for="qSel">Quantity (Mix &amp; Match Tier)</label>
           <select id="qSel">
-            <option value="1">1 unit (Try WELCOME5 -A$5 or 1st-order 500 pts A$45+)</option>
-            <option value="2">2 units (Try TG8 -A$8 on A$89+)</option>
+            <option value="1">1 unit (Try WELCOME5 -A$5 or 1st-order 500 pts A$35+)</option>
+            <option value="2">2 units (Join @ozvapemall_au Telegram for exclusive -A$8 on A$89+)</option>
             <option value="3" selected>3 units (Auto 6% OFF + Free Post A$115+)</option>
             <option value="6">6 units (Auto 10% OFF + Free Post)</option>
             <option value="10">10 units (Auto 12% OFF + Free Post)</option>
@@ -135,7 +135,7 @@
       const ship = sub >= 115 ? 0 : 14.95;
       const total = sub + ship;
       const c1k = (total / (m.puffs * q)) * 1000;
-      const tip = q < 3 ? (sub >= 89 ? ' Tip: apply non-stackable code TG8 (-A$8) or WELCOME5 (-A$5).' : ' Tip: apply non-stackable WELCOME5 (-A$5 on A$35+) or 1st-order 500 pts (-A$5 on A$45+).') : ' Automatic ' + Math.round(disc*100) + '% Mix & Match applied (non-stackable with manual coupons).';
+      const tip = q < 3 ? (sub >= 89 ? ' Tip: apply non-stackable WELCOME5 (-A$5) or join Telegram @ozvapemall_au for our exclusive -A$8 member code.' : ' Tip: apply non-stackable WELCOME5 (-A$5 on A$35+) or 1st-order 500 pts (-A$5 on A$35+).') : ' Automatic ' + Math.round(disc*100) + '% Mix & Match applied (non-stackable with manual coupons).';
       out.innerHTML = '<strong>' + q + ' × ' + m.name + '</strong>: Unit <strong>A$' + unit.toFixed(2) + ' AUD</strong> · Shipping: <strong>' + (ship === 0 ? 'FREE AusPost (≥ A$115!)' : 'A$14.95 flat') + '</strong> · Delivered Total: <strong style="color:#8ee3d0">A$' + total.toFixed(2) + ' AUD</strong> (' + (m.puffs * q).toLocaleString() + ' puffs = <strong>A$' + c1k.toFixed(2) + '/1K delivered</strong>).' + tip;
       btn.href = m.url;
     }
